@@ -139,10 +139,11 @@
     91.97% { transform: translate(778.0px, 79.0px); }
     92.61% { transform: translate(783.5px, 53.0px); }
     93.25% { transform: translate(789.0px, 79.0px); }
-    93.48% { transform: translate(791.0px, 79.0px); }
-    94.00% { transform: translate(795.5px, 65.0px); }
-    94.53% { transform: translate(800.0px, 139.0px); }
-    95.93% { transform: translate(812.0px, 139.0px); }
+    93.54% { transform: translate(791.5px, 79.0px); }
+    94.31% { transform: translate(798.1px, 17.0px); }
+    95.08% { transform: translate(804.8px, 34.0px); }
+    95.31% { transform: translate(806.8px, 34.0px); }
+    97.42% { transform: translate(824.9px, 26.0px); }
     99.53% { transform: translate(843.0px, 139.0px); }
     100.00% { transform: translate(847.0px, 139.0px); }
     }
@@ -518,7 +519,8 @@
     <rect x="785" y="100" width="12" height="12" rx="2" ry="2" fill="#ebedf0" stroke="#e1e4e8" stroke-width="0.5"><title>2026-12-24: 0 contributions</title></rect>
     <rect x="785" y="115" width="12" height="12" rx="2" ry="2" fill="#ebedf0" stroke="#e1e4e8" stroke-width="0.5"><title>2026-12-25: 0 contributions</title></rect>
     <rect x="785" y="130" width="12" height="12" rx="2" ry="2" fill="#ebedf0" stroke="#e1e4e8" stroke-width="0.5"><title>2026-12-26: 0 contributions</title></rect>
-    <rect x="800" y="40" width="12" height="12" rx="2" ry="2" fill="#ebedf0" stroke="#e1e4e8" stroke-width="0.5"><title>2026-12-27: 0 contributions</title></rect>
+    <rect x="800" y="40" width="12" height="12" rx="2" ry="2" fill="#9be9a8" stroke="#40c463" stroke-width="0.5"><title>2026-12-27: 1 contributions</title></rect>
+    <rect x="800" y="55" width="12" height="12" rx="2" ry="2" fill="#ebedf0" stroke="#e1e4e8" stroke-width="0.5"><title>2026-12-28: 0 contributions</title></rect>
   </g>
 
   <!-- ground line -->
@@ -893,6 +895,20 @@
     <animate attributeName="y"
       values="61.0;61.0;49.0;49.0"
       keyTimes="0;0.9325;0.9475;1"
+      dur="23.85s"
+      repeatCount="indefinite"/>
+  </text>
+  
+  <text class="score-point" x="804.8" y="16.0" opacity="0" text-anchor="middle">
+    +10
+    <animate attributeName="opacity"
+      values="0;0;1;0;0"
+      keyTimes="0;0.9508;0.9508;0.9658;1"
+      dur="23.85s"
+      repeatCount="indefinite"/>
+    <animate attributeName="y"
+      values="16.0;16.0;4.0;4.0"
+      keyTimes="0;0.9508;0.9658;1"
       dur="23.85s"
       repeatCount="indefinite"/>
   </text>
